@@ -49,15 +49,17 @@ My interests lie at the intersection of software and silicon: developing automat
 - AWS Analytics training
 - Introduction to Cybersecurity
 
-### GitHub Overview
+## GitHub Overview
 
 <table align="center">
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=Muhammadsaifff&show_icons=true&hide_rank=true&theme=transparent&hide_border=true&hide=issues,prs,contribs&custom_title=GitHub%20Activity"/>
+      <img width="100%"
+        src="https://github-readme-stats.vercel.app/api?username=Muhammadsaifff&show_icons=true&hide_rank=true&hide=issues,prs,contribs&bg_color=00000000&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&hide_border=true&custom_title=GitHub%20Activity"/>
     </td>
     <td width="50%" align="center" valign="middle">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammadsaifff&layout=compact&theme=transparent&hide_border=true&custom_title=Top%20Languages"/>
+      <img width="100%"
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammadsaifff&layout=compact&bg_color=00000000&title_color=58A6FF&text_color=C9D1D9&hide_border=true&custom_title=Top%20Languages"/>
     </td>
   </tr>
 </table>
