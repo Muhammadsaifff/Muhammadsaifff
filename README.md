@@ -12,7 +12,7 @@ My interests lie at the intersection of software and silicon: developing automat
 
 - **Current focus:** EDA automation, analog layout workflows, Cadence Virtuoso and SKILL scripting.
 - **Engineering background:** RISC-V architecture, RTL design, functional verification and RTL-to-GDSII implementation.
-- **Education:** BS Computer Science, UIT University — CGPA 3.52/4.00.
+- **Education:** BS Computer Science, UIT University.
 
 ## Technical expertise
 
