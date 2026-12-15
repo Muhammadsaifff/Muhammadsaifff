@@ -49,14 +49,14 @@ My interests lie at the intersection of software and silicon: developing automat
 - AWS Analytics training
 - Introduction to Cybersecurity
 
-## GitHub activity
+## GitHub Overview
 
-<div align="center">
-  <a href="https://github.com/Muhammadsaifff">
-    <img src="https://github-readme-stats.vercel.app/api?username=Muhammadsaifff&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;include_all_commits=true" alt="GitHub statistics" width="49%" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammadsaifff&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Repository language distribution" width="49%" />
-  </a>
-</div>
+<p align="center">
+  <img width="49%" align="top"
+    src="https://github-readme-stats.vercel.app/api?username=Muhammadsaifff&show_icons=true&hide_rank=true&hide=issues,prs,contribs&theme=github_dark&hide_border=true&include_all_commits=true&custom_title=GitHub%20Activity" />
+  <img width="49%" align="top"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammadsaifff&layout=compact&theme=github_dark&hide_border=true&langs_count=6&custom_title=Top%20Languages" />
+</p>
 
 ## Connect with me
 
